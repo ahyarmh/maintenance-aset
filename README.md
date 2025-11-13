@@ -8,8 +8,6 @@ Sistem terdiri dari tiga modul utama:
 2. **Maintenance Aset**
 3. **Pengajuan Perbaikan Aset** *(fokus utama analisis pada modul ini)*
 
----
-
 ## Tujuan Proyek
 
 ### Tujuan Umum
@@ -18,8 +16,6 @@ Membangun sistem informasi yang dapat membantu organisasi dalam mengelola proses
 ### Tujuan Khusus Modul Pengajuan Perbaikan
 Menentukan **prioritas perbaikan aset** berdasarkan beberapa kriteria yang telah ditentukan, seperti tingkat kerusakan, urgensi, dan nilai aset, untuk membantu pengambilan keputusan yang lebih objektif.
 
----
-
 ## Peran System Analyst
 
 Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
@@ -27,8 +23,6 @@ Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
 - **Perancangan sistem (System Design)**: membuat model konseptual sistem dalam bentuk UML diagram.  
 - **Spesifikasi fungsional dan non-fungsional**: mendokumentasikan kebutuhan sistem secara formal.  
 - **Koordinasi implementasi**: memberikan panduan teknis bagi pengembang untuk menerapkan hasil rancangan.
-
----
 
 ## Tahapan Analisis dan Perancangan
 
@@ -46,8 +40,6 @@ Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
 3. **Perancangan Basis Data**
    - Mendesain struktur tabel menggunakan ERD.
 
----
-
 ## Modul Fokus: Pengajuan Perbaikan Aset
 
 Modul ini dirancang untuk:
@@ -56,8 +48,6 @@ Modul ini dirancang untuk:
 - Memberikan hasil peringkat aset yang perlu diperbaiki terlebih dahulu.
 
 Hasil analisis prioritas membantu manajemen dalam menentukan urutan penanganan perbaikan aset secara efisien.
-
----
 
 ## Dokumentasi UML
 
