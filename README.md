@@ -1,4 +1,4 @@
-# 🧠 Sistem Informasi Maintenance Aset  
+# Sistem Informasi Maintenance Aset  
 *(Analisis dan Perancangan Sistem – Tugas Akhir)*
 
 Proyek ini merupakan hasil analisis dan perancangan sistem informasi yang bertujuan untuk **meningkatkan efisiensi pengelolaan data aset dan proses perbaikan**, sehingga aset selalu dalam kondisi siap digunakan.
@@ -10,7 +10,7 @@ Sistem terdiri dari tiga modul utama:
 
 ---
 
-## 🎯 Tujuan Proyek
+## Tujuan Proyek
 
 ### Tujuan Umum
 Membangun sistem informasi yang dapat membantu organisasi dalam mengelola proses maintenance aset secara terintegrasi dan efisien.
@@ -20,7 +20,7 @@ Menentukan **prioritas perbaikan aset** berdasarkan beberapa kriteria yang telah
 
 ---
 
-## 🧩 Peran System Analyst
+## Peran System Analyst
 
 Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
 - **Analisis kebutuhan sistem**: mengidentifikasi kebutuhan pengguna dan proses bisnis.  
@@ -30,7 +30,7 @@ Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
 
 ---
 
-## 🧾 Tahapan Analisis dan Perancangan
+## Tahapan Analisis dan Perancangan
 
 1. **Analisis Kebutuhan**
    - Mengidentifikasi aktor yang terlibat dalam proses maintenance aset.
@@ -48,7 +48,7 @@ Sebagai **System Analyst**, tanggung jawab utama dalam proyek ini meliputi:
 
 ---
 
-## 🧠 Modul Fokus: Pengajuan Perbaikan Aset
+## Modul Fokus: Pengajuan Perbaikan Aset
 
 Modul ini dirancang untuk:
 - Menyimpan data pengajuan perbaikan aset.
@@ -59,7 +59,7 @@ Hasil analisis prioritas membantu manajemen dalam menentukan urutan penanganan p
 
 ---
 
-## 🧱 Dokumentasi UML
+## Dokumentasi UML
 
-Semua hasil rancangan sistem dapat ditemukan pada folder:
+Ada di folder # Dokumen
 
